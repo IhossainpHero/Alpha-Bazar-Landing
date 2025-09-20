@@ -5,7 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 
 // Shipping costs are defined here for easy modification
 const shippingCost = {
-  insideDhaka: 110,
+  insideDhaka: 80,
   outsideDhaka: 120,
 };
 
